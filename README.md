@@ -72,7 +72,7 @@ Koneksi DBeaver disiapkan memakai SSH tunnel ke database `kopi_pagi`.
 ```text
 Database: kopi_pagi
 User: kopi_user
-Password: KopiPagi_2026_StrongPass!
+Password: *********
 ```
 
 Gunakan SSH tunnel agar PostgreSQL tetap aman dan tidak dibuka langsung ke publik.
