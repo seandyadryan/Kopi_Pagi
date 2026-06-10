@@ -24,7 +24,7 @@ return new class extends Migration
             $table->string('category', 80);
             $table->unsignedBigInteger('price');
             $table->string('badge', 80)->nullable();
-            $table->unsignedInteger('background_color')->default(0xFFE7F3DF);
+            $table->unsignedBigInteger('background_color')->default(0xFFE7F3DF);
             $table->boolean('is_active')->default(true);
             $table->timestamps();
         });

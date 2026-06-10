@@ -19,7 +19,7 @@ CREATE TABLE products (
     category VARCHAR(80) NOT NULL,
     price BIGINT NOT NULL,
     badge VARCHAR(80),
-    background_color INTEGER NOT NULL DEFAULT 15135615,
+    background_color BIGINT NOT NULL DEFAULT 4293391327,
     is_active BOOLEAN NOT NULL DEFAULT true,
     created_at TIMESTAMP NULL,
     updated_at TIMESTAMP NULL
