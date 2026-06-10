@@ -52,7 +52,7 @@ Contoh payload `POST /api/orders`:
 ```json
 {
   "customer_name": "SEANDY ADRYAN",
-  "customer_phone": "+6285179939024",
+  "customer_phone": "+62888888888",
   "store_id": 1,
   "need_bag": true,
   "items": [
