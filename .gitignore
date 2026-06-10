@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.env
+*.local
+
+kopi_mobile/.dart_tool/
+kopi_mobile/build/
+kopi_mobile/.fvm/versions/
+kopi_mobile/.fvm/flutter_sdk
+
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/storage/*.key
